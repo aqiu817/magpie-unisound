@@ -71,4 +71,4 @@ TP_KEY=tp-… bun scripts/smoke.mjs    # live smoke (catalog + streaming)
 
 ## License
 
-MIT
+Apache-2.0
